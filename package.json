@@ -1,0 +1,11 @@
+{
+  "name": "staysprivate-core",
+  "version": "1.0.0",
+  "description": "Browser-based file conversion libraries — the code behind staysprivate.com. All processing happens locally; files are never uploaded.",
+  "keywords": ["mbox", "eml", "msg", "vcard", "vcf", "ics", "qbo", "ofx", "qif", "docx", "metadata", "exif", "motion-photo", "privacy", "client-side", "browser"],
+  "license": "MIT",
+  "author": "Muhammad Rashid Nawaz",
+  "homepage": "https://staysprivate.com",
+  "repository": { "type": "git", "url": "https://github.com/staysprivate-wq/staysprivate-core" },
+  "type": "module"
+}
